@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Back for Seconds: Food Log</title>
+<meta name="description" content="A private food log: remember every dish, and whether you'd order it again.">
+<link rel="icon" href="icon.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fff8f6;
+    --text: #231916;
+    --muted: #5c4a44;
+    --accent: #a23f1c;
+    --rule: #eadbd5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1b110e;
+      --text: #f2dfd9;
+      --muted: #c9b2aa;
+      --accent: #ffb59e;
+      --rule: #3a2b26;
+    }
+  }
+  html { background: var(--bg); }
+  body {
+    margin: 0 auto;
+    max-width: 40rem;
+    padding: 2rem 1.25rem 4rem;
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--text);
+  }
+  header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+  header img { width: 72px; height: 72px; border-radius: 16px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0; }
+  .tagline { color: var(--muted); margin: 0.2rem 0 0; }
+  h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; }
+  ul { padding-left: 1.25rem; }
+  a { color: var(--accent); }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="">
+  <div>
+    <h1>Back for Seconds</h1>
+    <p class="tagline">Have I had this before, and was it any good?</p>
+  </div>
+</header>
+
+<p>Back for Seconds is a private food log for iPhone and Android. Log the dishes you eat out, the recipes you cook and the things you buy, rate them, and know whether to order them again the next time you're looking at a menu.</p>
+
+<ul>
+  <li>Log a dish in seconds: place, dish, a rating, done.</li>
+  <li>Search "Have I had this?" to see every time you had it.</li>
+  <li>Recipes, store-bought favorites, tags and a Want to Try list.</li>
+  <li>An optional map of where you ate.</li>
+  <li>Everything stays on your phone. No account, no ads, no tracking.</li>
+</ul>
+
+<h2>Support</h2>
+<p>Questions, problems or ideas? Email <a href="mailto:aaron@bowwwl.com">aaron@bowwwl.com</a>.</p>
+
+<h2>Common questions</h2>
+<p><strong>Where is my data?</strong> Only on your phone. Your phone's own backup (iCloud or Google) includes it, like other apps.</p>
+<p><strong>How do I move to a new phone?</strong> On an iPhone-to-iPhone or Android-to-Android move, your phone's backup brings it along. To move between iPhone and Android, open Settings &rarr; Export data on the old phone, save the file, then Settings &rarr; Import data on the new one.</p>
+<p><strong>Why does it ask for my location?</strong> Only when you turn on "Save location" while logging, or tap "Show my location" on the map. Location is never required.</p>
+<p><strong>How do I delete everything?</strong> Settings &rarr; Delete all data erases everything from the app on that phone. Uninstalling the app does too.</p>
+
+<h2>Privacy</h2>
+<p>Read the <a href="privacy.html">privacy policy</a>. In short: nothing you log leaves your phone, and no data is collected.</p>
+
+<footer>&copy; 2026 Aaron Phillips &middot; <a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>
